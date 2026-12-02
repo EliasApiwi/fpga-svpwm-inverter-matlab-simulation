@@ -1,0 +1,8 @@
+THD_load_current_pct 0.2299
+THD_bridge_current_pct 2.7034
+THD_line_voltage_pct 41.1816
+I1_peak_A 9.7309
+I1_expected_peak_A 9.6732
+sectors 1 2 3 4 5 6
+maxT1T2 0.900000
+f_resonance_Hz 711.8

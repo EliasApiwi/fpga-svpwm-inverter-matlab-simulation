@@ -1,0 +1,35 @@
+5. Printing statistics.
+
+=== svpwm_top ===
+
+   Number of wires:               7784
+   Number of wire bits:           8762
+   Number of public wires:         106
+   Number of public wire bits:    1056
+   Number of ports:                 18
+   Number of port bits:            146
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               7984
+     $_ANDNOT_                    2241
+     $_AND_                        617
+     $_DFF_P_                       32
+     $_MUX_                        885
+     $_NAND_                       269
+     $_NOR_                        373
+     $_NOT_                        311
+     $_ORNOT_                      501
+     $_OR_                         724
+     $_SDFFE_PP0P_                  61
+     $_SDFF_PP0_                   132
+     $_SDFF_PP1_                     8
+     $_SR_PP_                        1
+     $_XNOR_                       562
+     $_XOR_                       1262
+     $scopeinfo                      5
+
+Warnings: 1 unique messages, 1 total
+End of script. Logfile hash: a014eaf749, CPU: user 1.35s system 0.02s, MEM: 62.99 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 29% 1x abc (0 sec), 17% 36x opt_expr (0 sec), ...

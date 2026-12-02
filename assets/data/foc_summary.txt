@@ -1,0 +1,8 @@
+regulation_err_rpm 6.607
+speed_dip_rpm 51.378
+recovery_ms 50.200
+max_abs_id_A 0.00114
+peak_iq_A 2.516
+iq_ss_A 2.2371
+iq_expected_A 2.1943
+final_speed_rpm 2999.22

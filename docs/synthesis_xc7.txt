@@ -1,0 +1,36 @@
+5. Printing statistics.
+
+=== svpwm_top ===
+
+   Number of wires:                752
+   Number of wire bits:           3645
+   Number of public wires:         107
+   Number of public wire bits:    1078
+   Number of ports:                 18
+   Number of port bits:            146
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1381
+     $scopeinfo                      5
+     BUFG                            1
+     CARRY4                         96
+     DSP48E1                         5
+     FDRE                          209
+     FDSE                            8
+     IBUF                           36
+     INV                            83
+     LDCE                            1
+     LUT2                          247
+     LUT3                          110
+     LUT4                           38
+     LUT5                          114
+     LUT6                          222
+     MUXF7                          89
+     MUXF8                           7
+     OBUF                          110
+
+Warnings: 1 unique messages, 1 total
+End of script. Logfile hash: 486a9146a4, CPU: user 2.96s system 0.06s, MEM: 144.76 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 35% 21x read_verilog (1 sec), 13% 1x abc (0 sec), ...
