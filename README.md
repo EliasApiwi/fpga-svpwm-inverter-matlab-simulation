@@ -1,3 +1,5 @@
+[![CI](https://github.com/iliasskjaja/fpga-svpwm-inverter-matlab-simulation/actions/workflows/ci.yml/badge.svg)](https://github.com/iliasskjaja/fpga-svpwm-inverter-matlab-simulation/actions/workflows/ci.yml)
+
 # Space-Vector PWM inverter and PMSM drive — MATLAB/Octave models + Verilog RTL
 
 A complete, executable design package for a three-phase two-level inverter
