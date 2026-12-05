@@ -295,3 +295,7 @@ gtkwave fpga_verilog/sim/svpwm.vcd
   (current regulators, anti-windup, dead-time compensation).
 - IEC 60255-151 for the inverse-time characteristic normally added on top of
   this modulator in a protection relay.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Author: Iliass Kjaja, electrical engineering and automation student. This is a simulation and teaching project, not a certified engineering tool.
