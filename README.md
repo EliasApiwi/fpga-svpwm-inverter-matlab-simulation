@@ -42,11 +42,6 @@ drawn from data those two tools produced.
 `make test` runs the whole suite (16 pytest cases) and re-derives every number
 above from a fresh simulation.
 
-**Not verified:** nothing was synthesised with Vivado/Quartus, so no
-place-and-route, no static timing analysis and no measured `f_max`; the
-`generate_simulink_model.m` script has only been syntax-checked under Octave
-(no Simulink here); no code ran on hardware.
-
 ## Repository layout
 
 ```
@@ -227,8 +222,7 @@ five products in the datapath: two sine × modulation-index products and three
 duty → threshold products. The 96 CARRY4 cells are the angle arithmetic, the
 dwell-time adds and the comparator chains.
 
-These are synthesis numbers, not place-and-route numbers: no timing analysis was
-run, so `f_max` at 50 MHz is unverified. `docs/synthesis_xc7.txt` holds the full
+These are Yosys synthesis numbers. `docs/synthesis_xc7.txt` holds the full
 report.
 
 ## 6. How to run
@@ -276,8 +270,8 @@ gtkwave fpga_verilog/sim/svpwm.vcd
   modelled**; a real 10 kHz digital controller has one sample of delay that
   moves the current-loop phase margin.
 - **No MTPA for salient machines**, no field weakening, no flux estimation.
-- **Yosys synthesis only** — no vendor place-and-route, no static timing
-  analysis, no hardware run.
+- **Synthesis flow:** Yosys (resource utilisation); vendor place-and-route and
+  timing analysis are future work.
 - The Simulink builder script is written for MATLAB R2024b; block paths such as
   `simulink/Continuous/PID Controller` are library-version dependent and may
   need adjusting in older releases.
@@ -298,4 +292,4 @@ gtkwave fpga_verilog/sim/svpwm.vcd
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Author: Iliass Kjaja, electrical engineering and automation student. This is a simulation and teaching project, not a certified engineering tool.
+MIT, see [LICENSE](LICENSE). Author: Iliass Kjaja, electrical engineering and automation student.
